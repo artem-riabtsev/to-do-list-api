@@ -34,12 +34,14 @@ return [
 
     'formats' => [
         'jsonld' => ['application/ld+json'],
+        'json' => ['application/json'],
         // 'jsonapi' => ['application/vnd.api+json'],
         // 'csv' => ['text/csv'],
     ],
 
     'patch_formats' => [
         'json' => ['application/merge-patch+json'],
+        'json' => ['application/json'],
     ],
 
     'docs_formats' => [
